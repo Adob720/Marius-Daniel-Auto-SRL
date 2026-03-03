@@ -149,3 +149,41 @@ footer{
     height: 400px;
     border-radius: 100px 100px 10px 100px;    
 }
+.Horia{
+    display: flex;
+    flex-direction: column;
+}
+.tinichigerie{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.polishare{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.inchirieri{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.vopsitorie{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.diagnoza{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.poza-stanga{
+    padding: 100px;
+}
+.poza-dreapta{
+    padding: 100px;
+}
+.cv{
+    padding: 100px;
+}
